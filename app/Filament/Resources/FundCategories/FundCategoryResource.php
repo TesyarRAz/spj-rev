@@ -13,12 +13,15 @@ use Filament\Resources\Resource;
 use Filament\Schemas\Schema;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Table;
+use UnitEnum;
 
 class FundCategoryResource extends Resource
 {
     protected static ?string $model = FundCategory::class;
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::Tag;
+
+    protected static string | UnitEnum | null $navigationGroup = 'Master Data';
 
     public static function form(Schema $schema): Schema
     {

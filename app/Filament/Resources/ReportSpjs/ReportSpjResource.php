@@ -16,12 +16,15 @@ use Filament\Resources\Resource;
 use Filament\Schemas\Schema;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Table;
+use UnitEnum;
 
 class ReportSpjResource extends Resource
 {
     protected static ?string $model = ReportSpj::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedDocument;
+    protected static string|BackedEnum|null $navigationIcon = Heroicon::DocumentText;
+
+    protected static string | UnitEnum | null $navigationGroup = 'Planning & Reporting';
 
     public static function form(Schema $schema): Schema
     {

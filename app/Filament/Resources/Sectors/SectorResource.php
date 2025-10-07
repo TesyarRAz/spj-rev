@@ -15,12 +15,15 @@ use Filament\Resources\Resource;
 use Filament\Schemas\Schema;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Table;
+use UnitEnum;
 
 class SectorResource extends Resource
 {
     protected static ?string $model = Sector::class;
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::BuildingOffice;
+
+    protected static string | UnitEnum | null $navigationGroup = 'Master Data';
 
     public static function form(Schema $schema): Schema
     {
